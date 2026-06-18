@@ -1,0 +1,47 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Where uploaded images are stored in the repo
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "artists"
+    label: "Artists"
+    files:
+      - label: "Artist Directory"
+        name: "artists"
+        file: "data/artists.json"
+        format: "json"
+        fields:
+          - label: "Artists"
+            name: "artists"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Name",      name: "name",     widget: "string" }
+              - { label: "Slug",      name: "slug",     widget: "string", hint: "URL-safe version of name, e.g. justice-babama" }
+              - { label: "Type",      name: "type",     widget: "select", options: ["Sculpture","Painting"] }
+              - { label: "Hometown",  name: "hometown", widget: "string", required: false }
+              - { label: "Born",      name: "born",     widget: "number", required: false, value_type: "int" }
+              - { label: "Portrait",  name: "portrait", widget: "image",  required: false, allow_multiple: false }
+              - { label: "Tagline",   name: "tagline",  widget: "string" }
+              - { label: "Biography", name: "biography",widget: "text" }
+              - { label: "Featured on homepage", name: "featured", widget: "boolean", default: false }
+              - label: "Artworks"
+                name: "artworks"
+                widget: "list"
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Reference ID", name: "id",         widget: "string",   required: false }
+                  - { label: "Title",        name: "title",      widget: "string" }
+                  - { label: "Material",     name: "material",   widget: "string",   required: false }
+                  - { label: "Dimensions",   name: "dimensions", widget: "string",   required: false, hint: "e.g. 34 × 14 × 21 cm" }
+                  - { label: "Image",        name: "image",      widget: "image",    required: false }
+                  - label: "Status"
+                    name: "status"
+                    widget: "select"
+                    default: "Available"
+                    options: ["Available", "On loan", "Exhibited abroad", "Sold", "Private collection"]

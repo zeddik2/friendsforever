@@ -1,0 +1,1086 @@
+{
+  "artists": [
+    {
+      "name": "Antony Makurirofa",
+      "slug": "antony-makurirofa",
+      "type": "Sculpture",
+      "hometown": "Masvingo",
+      "born": 1962,
+      "portrait": "/images/artists/Antony_Makurirofa/portrait.jpg",
+      "tagline": "Sculptor of portraits and human figures with fine facial features (1962–2026).",
+      "biography": "Antony passed away 18 May 2026 at his home in Masvingo. He created beautiful portraits and human figures in stone, always with fine features of the face. People at work, on the road carrying firewood, and reliefs from the Christian Bible such as 'Madonna' or 'Visitor From The East'.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "28468",
+          "title": "Fish Head",
+          "material": "Greenserpentine",
+          "dimensions": "14 × 6 × 23 cm",
+          "image": "/images/artworks/Antony_Makurirofa/28468_Fish_Head.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "28477",
+          "title": "Knight Jar",
+          "material": "Serpentine",
+          "dimensions": "13 × 21 × 10 cm",
+          "image": "/images/artworks/Antony_Makurirofa/28477_Knight_Jar.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29549",
+          "title": "Lao Head",
+          "material": "Springstone",
+          "dimensions": "54 × 9 × 18 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29549_Lao_Head.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29548",
+          "title": "Moon Head",
+          "material": "Opal",
+          "dimensions": "40 × 8 × 18 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29548_Moon_Head.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29554",
+          "title": "Possessed Drummer",
+          "material": "Serpentine",
+          "dimensions": "110 × 30 × 33 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29554_Possessed_Drummer.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "27457",
+          "title": "Resting Bird",
+          "material": "Opal",
+          "dimensions": "22 × 11 × 16 cm",
+          "image": "/images/artworks/Antony_Makurirofa/27457_Resting_Bird.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29558",
+          "title": "Rural Life",
+          "material": "Opal",
+          "dimensions": "25 × 7 × 12 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29558_Rural_Life.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29539",
+          "title": "Spy Head",
+          "material": "Springstone",
+          "dimensions": "44 × 8 × 12 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29539_Spy_Head.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29555",
+          "title": "Story Teller",
+          "material": "Serpentine",
+          "dimensions": "17 × 12 × 25 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29555_Story_Teller.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29556",
+          "title": "Traveller",
+          "material": "Opal",
+          "dimensions": "28 × 13 × 12 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29556_Traveller.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29553",
+          "title": "Very Attentive",
+          "material": "Springstone",
+          "dimensions": "52 × 8 × 14 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29553_Very_Attentive.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "28472",
+          "title": "Virgin Mary",
+          "material": "Serpentine",
+          "dimensions": "18 × 7 × 11 cm",
+          "image": "/images/artworks/Antony_Makurirofa/28472_Virgin_Mary.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29546",
+          "title": "Visitor",
+          "material": "Springstone",
+          "dimensions": "109 × 37 × 21 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29546_Visitor.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "28487",
+          "title": "War Mask",
+          "material": "Opal",
+          "dimensions": "29 × 9 × 5 cm",
+          "image": "/images/artworks/Antony_Makurirofa/28487_War_Mask.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "28486",
+          "title": "Winnowing Woman",
+          "material": "Opal",
+          "dimensions": "28 × 8 × 8 cm",
+          "image": "/images/artworks/Antony_Makurirofa/28486_Winnowing_Woman.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29547",
+          "title": "Young Warrior",
+          "material": "Springstone",
+          "dimensions": "36 × 10 × 14 cm",
+          "image": "/images/artworks/Antony_Makurirofa/29547_Young_Warrior.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "26546",
+          "title": "Young Warrior (Opal)",
+          "material": "Opal",
+          "dimensions": "23 × 8 × 10 cm",
+          "image": "/images/artworks/Antony_Makurirofa/26546_Young_Warrior_Opal.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Fungai Mwarowa",
+      "slug": "fungai-mwarowa",
+      "type": "Sculpture",
+      "hometown": "Chimanimani",
+      "born": 1968,
+      "portrait": "/images/artists/Fungai_Mwarowa/portrait.jpeg",
+      "tagline": "Master sculptor apprenticed to Joram Mariga, the father of Zimbabwean stone sculpture.",
+      "biography": "Fungayi was born in 1968 in Chimanimani and learned sculpting as an apprentice to the now late Joram Mariga, the 'Father of Zimbabwean Stone Sculpture'. He works on hard stones and realizes possibilities in purple lepidiolite, green verdite, leopard rock and red granite. His subjects include animals and traditional themes. He also has great pedagogical talent and visited European schools to teach teenagers stone sculpture.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "24352",
+          "title": "Proud Man",
+          "material": "Springstone",
+          "dimensions": "70 × 48 × 33 cm",
+          "image": "/images/artworks/Fungai_Mwarowa/24352_Proud_Man.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Victor Fire",
+      "slug": "victor-fire",
+      "type": "Sculpture",
+      "hometown": "Guruve",
+      "born": 1965,
+      "portrait": "/images/artists/Victor_Fire/portrait.jpg",
+      "tagline": "Award-winning sculptor, Best Sculptor of Zimbabwe 2004.",
+      "biography": "Victor Fire was born in 1965 in Guruve. He began sculpting at Tengenenge in 1987. He was awarded 'Best Sculptor of Zimbabwe' by the National Arts Council of Zimbabwe in 2004. He works permanently in Ruwa.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "24451",
+          "title": "Headman",
+          "material": "Springstone",
+          "dimensions": "108 × 33 × 27 cm",
+          "image": "/images/artworks/Victor_Fire/24451_Headman.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Godfrey Kututwa",
+      "slug": "godfrey-kututwa",
+      "type": "Sculpture",
+      "hometown": "Nyanga",
+      "born": 1967,
+      "portrait": "/images/artists/Godfrey_Kututwa/portrait.jpg",
+      "tagline": "Founding member of Friends Forever Zimbabwe, trained by Claud Nyanhongo.",
+      "biography": "Godfrey Kututwa was born in 1967 in Nyanga, the eastern highland of Zimbabwe. He was trained in stone sculpting by Claud Nyanhongo, first generation artist and father to Agnes and Marian Nyanhongo. He was among the founders of Friends Forever in 2004.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "28303",
+          "title": "Spirit Of Three Springstone",
+          "material": "Springstone",
+          "dimensions": "107 × 60 × 34 cm",
+          "image": "/images/artworks/Godfrey_Kututwa/28303_Spirit_Of_Three_Springstone.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Marian Nyanhongo",
+      "slug": "marian-nyanhongo",
+      "type": "Sculpture",
+      "hometown": "Nyanga",
+      "born": null,
+      "portrait": "/images/artists/Marian_Nyanhongo/portrait.jpg",
+      "tagline": "Sculptor reflecting women's roles and emotions through bold stone forms.",
+      "biography": "The Nyanhongo family comes from Nyanga. Marian's work reflects women's situations in society, the role they play and their emotions. She is proud of her bold and meaningful stone sculptures.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "27075",
+          "title": "Story Teller",
+          "material": "Springstone",
+          "dimensions": "27 × 15 × 18 cm",
+          "image": "/images/artworks/Marian_Nyanhongo/27075_Story_Teller.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Arthur Fata",
+      "slug": "arthur-fata",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Arthur_Fata/portrait.jpg",
+      "tagline": "Classically trained sculptor blending Zimbabwean stone with European technique.",
+      "biography": "The B.A.T. workshop school at the National Gallery of Zimbabwe in Harare gave Arthur Fata his first training. He then went abroad to England, Portugal and especially Bulgaria, where he studied at the Academy in Sofia, acquiring classical sculpting skills combined with Zimbabwean stones.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "29069",
+          "title": "Baby In The Womb",
+          "material": "Serpentine",
+          "dimensions": "95 × 52 × 32 cm",
+          "image": "/images/artworks/Arthur_Fata/29069_Baby_In_The_Womb.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "24114",
+          "title": "Head",
+          "material": "Granite",
+          "dimensions": "30 × 32 × 31 cm",
+          "image": "/images/artworks/Arthur_Fata/24114_Head.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "28595",
+          "title": "Head (Lepidiolite)",
+          "material": "Lepidiolite",
+          "dimensions": "26 × 13 × 26 cm",
+          "image": "/images/artworks/Arthur_Fata/28595_Head_Lepidiolite.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29068",
+          "title": "Herron",
+          "material": "Springstone",
+          "dimensions": "130 × 35 × 45 cm",
+          "image": "/images/artworks/Arthur_Fata/29068_Herron.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Tendai Mukomberanwa",
+      "slug": "tendai-mukomberanwa",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Tendai_Mukomberanwa/portrait.jpg",
+      "tagline": "Sculptor from the renowned Mukomberanwa family.",
+      "biography": "Tendai Mukomberanwa is a stone sculptor and member of the Mukomberanwa family.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "28452",
+          "title": "In Touch With My Spirit",
+          "material": "Springstone",
+          "dimensions": "63 × 27 × 16 cm",
+          "image": "/images/artworks/Tendai_Mukomberanwa/28452_In_Touch_With_My_Spirit.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "James Jali",
+      "slug": "james-jali",
+      "type": "Painting",
+      "hometown": "Goromonzi",
+      "born": 1981,
+      "portrait": "/images/artists/James_Jali/portrait.jpg",
+      "tagline": "Painter of vibrant, energy-filled acrylics of Zimbabwean life.",
+      "biography": "Born in 1981 in Goromonzi, Zimbabwe. Attended BAT Visual Art Studio 1993-1995. His paintings are loaded with energy in colours, movements and motives. Nothing stands still.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "",
+          "title": "Biggest Gathering",
+          "material": "Acrylic on canvas",
+          "dimensions": "72 × 53 cm",
+          "image": "/images/artworks/James_Jali/Biggest_Gathering.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "",
+          "title": "Crowd",
+          "material": "Acrylic on canvas",
+          "dimensions": "43 × 53 cm",
+          "image": "/images/artworks/James_Jali/Crowd.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P42",
+          "title": "Front Gate",
+          "material": "Acrylic on canvas",
+          "dimensions": "59 × 79 cm",
+          "image": "/images/artworks/James_Jali/P42_Front_Gate.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "",
+          "title": "Hard Workers",
+          "material": "Acrylic on canvas",
+          "dimensions": "119 × 84 cm",
+          "image": "/images/artworks/James_Jali/Hard_Workers.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "",
+          "title": "Hot Day",
+          "material": "Acrylic on canvas",
+          "dimensions": "36 × 54 cm",
+          "image": "/images/artworks/James_Jali/Hot_Day.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "",
+          "title": "Junk Yard",
+          "material": "Acrylic on canvas",
+          "dimensions": "44 × 63 cm",
+          "image": "/images/artworks/James_Jali/Junk_Yard.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "",
+          "title": "Mud Waters",
+          "material": "Acrylic on canvas",
+          "dimensions": "38 × 52 cm",
+          "image": "/images/artworks/James_Jali/Mud_Waters.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P53",
+          "title": "Sacred Place",
+          "material": "Acrylic on canvas",
+          "dimensions": "65 × 76 cm",
+          "image": "/images/artworks/James_Jali/P53_Sacred_Place.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P93",
+          "title": "Sunrise",
+          "material": "Acrylic on canvas",
+          "dimensions": "59 × 79 cm",
+          "image": "/images/artworks/James_Jali/P93_Sunrise.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "",
+          "title": "Vendors",
+          "material": "Acrylic on canvas",
+          "dimensions": "119 × 87 cm",
+          "image": "/images/artworks/James_Jali/Vendors.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P51",
+          "title": "Wall",
+          "material": "Acrylic on canvas",
+          "dimensions": "44 × 63 cm",
+          "image": "/images/artworks/James_Jali/P51_Wall.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "",
+          "title": "Domboshava Showground",
+          "material": "Acrylic on canvas",
+          "dimensions": "65 × 72 cm",
+          "image": "/images/artworks/James_Jali/Domboshava_Showground.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "",
+          "title": "Ancient Rite",
+          "material": "Acrylic on canvas",
+          "dimensions": "96 × 68 cm",
+          "image": "/images/artworks/James_Jali/Ancient_Rite.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Freddy Tauro",
+      "slug": "freddy-tauro",
+      "type": "Painting",
+      "hometown": "Seke",
+      "born": 1979,
+      "portrait": "/images/artists/Freddy_Tauro/portrait.jpeg",
+      "tagline": "Painter of fresh, semi-abstract landscapes and urban scenes.",
+      "biography": "Born in 1979 in Seke, Zimbabwe. Attended BAT workshop school 1997-2000. He creates fresh and colourful, semi-abstract paintings depicting places and landscapes, both rural and urban. He is a great colourist.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "P83",
+          "title": "Backyard With A Water Tank",
+          "material": "Acrylic on canvas",
+          "dimensions": "74 × 84 cm",
+          "image": "/images/artworks/Freddy_Tauro/P83_Backyard_With_A_Water_Tank.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "GB01",
+          "title": "Garden in Blue",
+          "material": "Acrylic on canvas",
+          "dimensions": "117 × 150 cm",
+          "image": "/images/artworks/Freddy_Tauro/GB01_Garden_in_Blue.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P77",
+          "title": "Houses In Provence 1",
+          "material": "Acrylic on canvas",
+          "dimensions": "55 × 75 cm",
+          "image": "/images/artworks/Freddy_Tauro/P77_Houses_In_Provence_1.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P74",
+          "title": "Landscape After Rains",
+          "material": "Acrylic on canvas",
+          "dimensions": "119 × 150 cm",
+          "image": "/images/artworks/Freddy_Tauro/P74_Landscape_After_Rains.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P70",
+          "title": "Landscape Blue House",
+          "material": "Acrylic on canvas",
+          "dimensions": "56 × 75 cm",
+          "image": "/images/artworks/Freddy_Tauro/P70_Landscape_Blue_House.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P88",
+          "title": "Landscape In May 2",
+          "material": "Acrylic on canvas",
+          "dimensions": "98 × 114 cm",
+          "image": "/images/artworks/Freddy_Tauro/P88_Landscape_In_May_2.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P86",
+          "title": "Landscape In May",
+          "material": "Acrylic on canvas",
+          "dimensions": "100 × 104 cm",
+          "image": "/images/artworks/Freddy_Tauro/P86_Landscape_In_May.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P89",
+          "title": "Landscape In May 3",
+          "material": "Acrylic on canvas",
+          "dimensions": "70 × 88 cm",
+          "image": "/images/artworks/Freddy_Tauro/P89_Landscape_In_May_3.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P80",
+          "title": "Landscape Nyimbiri",
+          "material": "Acrylic on canvas",
+          "dimensions": "77 × 95 cm",
+          "image": "/images/artworks/Freddy_Tauro/P80_Landscape_Nyimbiri.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P69",
+          "title": "Landscape Red Hill",
+          "material": "Acrylic on canvas",
+          "dimensions": "53 × 73 cm",
+          "image": "/images/artworks/Freddy_Tauro/P69_Landscape_Red_Hill.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P68",
+          "title": "Road Leading To Blue Hill",
+          "material": "Acrylic on canvas",
+          "dimensions": "89 × 105 cm",
+          "image": "/images/artworks/Freddy_Tauro/P68_Road_Leading_To_Blue_Hill.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P63",
+          "title": "Village In Summer",
+          "material": "Acrylic on canvas",
+          "dimensions": "56 × 67 cm",
+          "image": "/images/artworks/Freddy_Tauro/P63_Village_In_Summer.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "P87",
+          "title": "White House With A Flower Garden",
+          "material": "Acrylic on canvas",
+          "dimensions": "100 × 104 cm",
+          "image": "/images/artworks/Freddy_Tauro/P87_White_House_With_A_Flower_Garden.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "ZS01",
+          "title": "Zengeza In Summer",
+          "material": "Acrylic on canvas",
+          "dimensions": "117 × 150 cm",
+          "image": "/images/artworks/Freddy_Tauro/ZS01_Zengeza_In_Summer.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Sylvester Mubayi",
+      "slug": "sylvester-mubayi",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Sylvester_Mubayi/portrait.jpg",
+      "tagline": "One of Zimbabwe's most celebrated stone sculptors.",
+      "biography": "Sylvester Mubayi is one of Zimbabwe's most celebrated stone sculptors.",
+      "featured": true,
+      "artworks": [
+        {
+          "id": "",
+          "title": "A Spirit Hand",
+          "material": "Springstone",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Wonder Luke",
+      "slug": "wonder-luke",
+      "type": "Sculpture",
+      "hometown": "Guruve",
+      "born": null,
+      "portrait": "/images/artists/Wonder_Luke/portrait.jpg",
+      "tagline": "Sculptor of expressive heads and faces, trained by Bernard Matemera.",
+      "biography": "Wonder Luke comes from the Guruve area. He came to Tengenenge and met Bernard Matemera, who taught and inspired him greatly. He has perfected heads of all sizes with beautiful facial features. He works permanently in Ruwa.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "26813",
+          "title": "Labour Pain",
+          "material": "Opal",
+          "dimensions": "27 × 12 × 18 cm",
+          "image": "/images/artworks/Wonder_Luke/26813_Labour_Pain.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Norbert Shamuyarira",
+      "slug": "norbert-shamuyarira",
+      "type": "Sculpture",
+      "hometown": "Ruwa",
+      "born": null,
+      "portrait": "/images/artists/Norbert_Shamuyarira/portrait.jpg",
+      "tagline": "Sculptor of humorous dancing figures, trained under Bernard Takawira.",
+      "biography": "Norbert Shamuyarira learned from the late Bernard Takawira. In recent years he creates works with humour — dancing girls with skirts whirling, sometimes near cartoon-like. He works permanently in Ruwa.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "29238",
+          "title": "Meditating",
+          "material": "Springstone",
+          "dimensions": "98 × 16 × 45 cm",
+          "image": "/images/artworks/Norbert_Shamuyarira/29238_Meditating.jpeg",
+          "status": "Available"
+        },
+        {
+          "id": "29044",
+          "title": "Proud Woman",
+          "material": "Springstone",
+          "dimensions": "165 × 45 × 26 cm",
+          "image": "/images/artworks/Norbert_Shamuyarira/29044_Proud_Woman.jpg",
+          "status": "Available"
+        },
+        {
+          "id": "29351",
+          "title": "Relaxing Woman",
+          "material": "Springstone",
+          "dimensions": "42 × 50 × 110 cm",
+          "image": "/images/artworks/Norbert_Shamuyarira/29351_Relaxing_Woman.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Lawrence Mukomberanwa",
+      "slug": "lawrence-mukomberanwa",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Lawrence_Mukomberanwa/portrait.jpeg",
+      "tagline": "Sculptor from the renowned Mukomberanwa family.",
+      "biography": "Lawrence Mukomberanwa is a member of the famous Mukomberanwa family of Zimbabwean stone sculptors.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "29317",
+          "title": "Flying Spirit",
+          "material": "Springstone",
+          "dimensions": "20 × 74 × 22 cm",
+          "image": "/images/artworks/Lawrence_Mukomberanwa/29317_Flying_Spirit.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Sydney Saizi",
+      "slug": "sydney-saizi",
+      "type": "Sculpture",
+      "hometown": "Ruwa",
+      "born": null,
+      "portrait": "/images/artists/Sydney_Saizi/portrait.jpg",
+      "tagline": "Sculptor apprenticed to Fungai Mwarowa; first masterpiece a mermaid.",
+      "biography": "Sydney Saizi has enjoyed the friendly company of his master, Fungayi Mwarowa, while he found his way towards mastering the art of Zimbabwean Stone Sculpture. Like his peers, he created his first masterpiece of size in April-May of 2017, and out of the three themes, Water, Stones, Plants, he chose Water and created a wonderful 'Mermaid', born directly out of the foam, just like the famous Venus by Boticelli. Already a mature artist, Sydney is also an important part of the social life at Springstone Trust, always ready to come to help and assistance.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "28089",
+          "title": "Fish",
+          "material": "Cobalt",
+          "dimensions": "48 × 11 × 74 cm",
+          "image": "/images/artworks/Sydney_Saizi/28089_Fish.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Stewart Chikwanda",
+      "slug": "stewart-chikwanda",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": null,
+      "portrait": "/images/artists/Stewart_Chikwanda/portrait.jpg",
+      "tagline": "Stone sculptor of birds and human figures.",
+      "biography": "Stewart Chikwanda is a stone sculptor and member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "28713",
+          "title": "King Owl",
+          "material": "Springstone",
+          "dimensions": "65 × 50 × 25 cm",
+          "image": "/images/artworks/Stewart_Chikwanda/28713_King_Owl.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Square Chikwanda",
+      "slug": "square-chikwanda",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": null,
+      "portrait": "/images/artists/Square_Chikwanda/portrait.jpg",
+      "tagline": "Sculptor of animals and human figures in stone.",
+      "biography": "Square Chikwanda is a stone sculptor and member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "29305",
+          "title": "Antelope",
+          "material": "Springstone",
+          "dimensions": "100 × 41 × 30 cm",
+          "image": "/images/artworks/Square_Chikwanda/29305_Antelope.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Edward Chiwawa",
+      "slug": "edward-chiwawa",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Edward_Chiwawa/portrait.jpg",
+      "tagline": "Stone sculptor specialising in cobalt stone.",
+      "biography": "Edward Chiwawa is a stone sculptor and member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "29054",
+          "title": "Great Fisherman",
+          "material": "Cobalt",
+          "dimensions": "69 × 67 × 16 cm",
+          "image": "/images/artworks/Edward_Chiwawa/29054_Great_Fisherman.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Mike Munyaradzi",
+      "slug": "mike-munyaradzi",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Mike_Munyaradzi/portrait.jpg",
+      "tagline": "Stone sculptor in the Munyaradzi family tradition.",
+      "biography": "Mike Munyaradzi is a stone sculptor and member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "0002",
+          "title": "Hunter",
+          "material": "Springstone",
+          "dimensions": "85 × 28 × 13 cm",
+          "image": "/images/artworks/Mike_Munyaradzi/0002_Hunter.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Netsai Mukomberanwa",
+      "slug": "netsai-mukomberanwa",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Netsai_Mukomberanwa/portrait.jpeg",
+      "tagline": "Sculptor from the renowned Mukomberanwa family.",
+      "biography": "Netsai Mukomberanwa is a member of the renowned Mukomberanwa family of Zimbabwean stone sculptors.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "29200",
+          "title": "My Family",
+          "material": "Opal",
+          "dimensions": "116 × 44 × 34 cm",
+          "image": "/images/artworks/Netsai_Mukomberanwa/29200_My_Family.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Bywell Sango",
+      "slug": "bywell-sango",
+      "type": "Sculpture",
+      "hometown": "Guruve",
+      "born": 1979,
+      "portrait": "/images/artists/Bywell_Sango/portrait.jpg",
+      "tagline": "Abstract sculptor whose inspiration comes from the shape of the stone itself.",
+      "biography": "Bywell Sango was born in Guruve in 1979. He develops abstract styles. His inspiration comes from the shape of the stone itself. He has exhibited in Austria, Germany, Denmark, Sweden, Norway, Finland and USA.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "27991",
+          "title": "Stages Of Life",
+          "material": "Granite",
+          "dimensions": "220 × 55 × 34 cm",
+          "image": "/images/artworks/Bywell_Sango/27991_Stages_Of_Life.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Leo Berekai",
+      "slug": "leo-berekai",
+      "type": "Sculpture",
+      "hometown": "Chitungwiza",
+      "born": 1976,
+      "portrait": "/images/artists/Leo_Berekai/portrait.jpg",
+      "tagline": "Sculptor showing the rhythms of everyday Zimbabwean life through stone.",
+      "biography": "Leo Berekai was born in 1976 in Chitungwiza. His stepfather Joseph Ndandarika was a famous sculptor. He likes to show common life in Zimbabwe through his sculptures. He has exhibited with Friends Forever since 2006.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "24814",
+          "title": "Whistling Man",
+          "material": "Stone",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Shephard Madzikatire",
+      "slug": "shephard-madzikatire",
+      "type": "Sculpture",
+      "hometown": "Ruwa",
+      "born": null,
+      "portrait": "/images/artists/Shephard_Madzikatire/portrait.jpg",
+      "tagline": "Sculptor of cubist heads with sharp edges and defined features.",
+      "biography": "18 years old, Shephard arrived in Harare and met his cousin, famous stone sculptor Moses Masaya. He developed a cubistic style — heads with sharp edges and facial features. He works permanently in Ruwa.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "27982",
+          "title": "Face Out",
+          "material": "Opal",
+          "dimensions": "38 × 18 × 7 cm",
+          "image": "/images/artworks/Shephard_Madzikatire/27982_Face_Out.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Tinashe Chawaipira",
+      "slug": "tinashe-chawaipira",
+      "type": "Sculpture",
+      "hometown": "Ruwa",
+      "born": 1989,
+      "portrait": "/images/artists/Tinashe_Chawaipira/portrait.jpeg",
+      "tagline": "Son and student of Wonder Luke, known for elephants and mermaids.",
+      "biography": "Tinashe Chawaipira is Wonder Luke's son and student. He started sculpting at Friends Forever from 2009 and graduated in May 2017. He likes birds, animals and humans, and specialises in small charming elephants and delightful mermaids.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "29223",
+          "title": "Teacher",
+          "material": "Springstone",
+          "dimensions": "33 × 11 × 30 cm",
+          "image": "/images/artworks/Tinashe_Chawaipira/29223_Teacher.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Justice Babama",
+      "slug": "justice-babama",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": null,
+      "portrait": "/images/artists/Justice_Babama/portrait.jpg",
+      "tagline": "Stone sculptor working in the Shona tradition.",
+      "biography": "Justice Babama is a sculptor working with Zimbabwean stone. He is a member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "29092",
+          "title": "Can I Have Your Heart",
+          "material": "Lemonopal",
+          "dimensions": "34 × 14 × 21 cm",
+          "image": "/images/artworks/Justice_Babama/29092_Can_I_Have_Your_Heart.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Samson Babama",
+      "slug": "samson-babama",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": null,
+      "portrait": "/images/artists/Samson_Babama/portrait.jpg",
+      "tagline": "Stone sculptor exploring nature through springstone.",
+      "biography": "Samson Babama is a sculptor working with Zimbabwean stone.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "",
+          "title": "Tree Planting Day",
+          "material": "Springstone",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Shelton Mubayi",
+      "slug": "shelton-mubayi",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Shelton_Mubayi/portrait.jpg",
+      "tagline": "Stone sculptor in the Mubayi family tradition.",
+      "biography": "Shelton Mubayi is a stone sculptor and member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "24068",
+          "title": "Proud Woman Bringing Food Home",
+          "material": "Springstone",
+          "dimensions": "90 × 37 × 23 cm",
+          "image": "/images/artworks/Shelton_Mubayi/24068_Proud_Woman_Bringing_Food_Home.jpeg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Kananasi Chaparadza",
+      "slug": "kananasi-chaparadza",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": null,
+      "portrait": "/images/artists/Kananasi_Chaparadza/portrait.jpg",
+      "tagline": "Stone sculptor carving birds and animals.",
+      "biography": "Kananasi Chaparadza is a stone sculptor working with Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "",
+          "title": "Calling Bird",
+          "material": "Serpentine",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Enos Gunja",
+      "slug": "enos-gunja",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": null,
+      "portrait": "/images/artists/Enos_Gunja/portrait.jpg",
+      "tagline": "Sculptor working in serpentine and springstone.",
+      "biography": "Enos Gunja is a stone sculptor and member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "",
+          "title": "Desperate Man",
+          "material": "Serpentine",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Shorayi Masaya",
+      "slug": "shorayi-masaya",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": null,
+      "portrait": "/images/artists/Shorayi_Masaya/portrait.jpg",
+      "tagline": "Carver of monumental, towering stone figures.",
+      "biography": "Shorayi Masaya is a stone sculptor and member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "26538",
+          "title": "Warrior",
+          "material": "Springstone",
+          "dimensions": "168 × 51 × 45 cm",
+          "image": "/images/artworks/Shorayi_Masaya/26538_Warrior.jpg",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Taguma Mukomberanwa",
+      "slug": "taguma-mukomberanwa",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "/images/artists/Taguma_Mukomberanwa/portrait.jpg",
+      "tagline": "Sculptor from the renowned Mukomberanwa family.",
+      "biography": "Taguma Mukomberanwa is a stone sculptor from the Mukomberanwa family.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "",
+          "title": "Water Spirit",
+          "material": "Serpentine",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Sabastian Chifamba",
+      "slug": "sabastian-chifamba",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": null,
+      "portrait": "/images/artists/Sabastian_Chifamba/portrait.jpg",
+      "tagline": "Stone sculptor working in springstone.",
+      "biography": "Sabastian Chifamba is a stone sculptor and member of Friends Forever Zimbabwe.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "",
+          "title": "My Day",
+          "material": "Springstone",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Titus Kasongo",
+      "slug": "titus-kasongo",
+      "type": "Sculpture",
+      "hometown": "Harare",
+      "born": null,
+      "portrait": "",
+      "tagline": "Sculptor in the Mukomberanwa tradition, with a style all his own.",
+      "biography": "Titus Kasongo has been working with the Mukomberanwa family for many years, especially as Anderson Mukomberanwa's assistant until 2003. He has his own unique style combining the roughness of a Mukomberanwa with his own kindness.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "28447",
+          "title": "Hustler",
+          "material": "Opal",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Collen Maduwapera",
+      "slug": "collen-maduwapera",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": 1967,
+      "portrait": "/images/artists/Collen_Maduwapera/portrait.jpg",
+      "tagline": "Sculptor trained under Nicholas Mukomberanwa; full-time artist since 1995.",
+      "biography": "Born in 1967. Started sculpting in 1990 under Nicholas Mukomberanwa. Became full time artist in 1995 after voluntary retirement from Zimbabwean Government.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "18515",
+          "title": "Resting Bird",
+          "material": "Springstone",
+          "dimensions": "",
+          "image": "",
+          "status": "Available"
+        }
+      ]
+    },
+    {
+      "name": "Ernest Thomas",
+      "slug": "ernest-thomas",
+      "type": "Sculpture",
+      "hometown": "Zimbabwe",
+      "born": 1960,
+      "portrait": "/images/artists/Ernest_Thomas/portrait.jpg",
+      "tagline": "Sculptor of women and mermaids, assistant to Nicholas Mukomberanwa (1960–2021).",
+      "biography": "Ernest worked as Nicholas Mukomberanwa's assistant in the 1990s. His subject matter was people, mainly women, often together showing affection, as well as mermaids. He passed away in 2021.",
+      "featured": false,
+      "artworks": [
+        {
+          "id": "23801",
+          "title": "Family",
+          "material": "Springstone",
+          "dimensions": "",
+          "image": "",
+          "status": "Sold"
+        }
+      ]
+    }
+  ]
+}

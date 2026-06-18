@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artists · Friends Forever Zimbabwe</title>
+  <meta name="description" content="Friends Forever Zimbabwe — a collective of stone sculptors and painters exhibiting worldwide.">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+<nav class="site-nav">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-circle" aria-hidden="true"></span>
+      <span class="nav-logo-text">Friends Forever<span class="nav-logo-sub">Zimbabwe</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">The Collective</a>
+      <a href="artists.html">Artists</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="gallery.html" class="btn nav-cta">View works</a>
+    </div>
+    <button class="nav-hamburger" id="nav-burger" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html">The Collective</a>
+    <a href="artists.html">Artists</a>
+    <a href="gallery.html">Gallery</a>
+  </div>
+</nav>
+<main>
+
+<div class="container">
+  <header class="page-header">
+    <p class="eyebrow">The collective</p>
+    <h1 id="artists-heading">Artists</h1>
+    <p>From the workshops of Harare to the hills of Nyanga — meet the sculptors and painters who make up Friends Forever Zimbabwe.</p>
+  </header>
+  <div class="filters">
+    <div class="filter-pills">
+      <button class="pill active" data-filter="All">All</button>
+      <button class="pill" data-filter="Sculpture">Sculptors</button>
+      <button class="pill" data-filter="Painting">Painters</button>
+    </div>
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="search" class="search-input" id="artist-search" placeholder="Search by name or town…" aria-label="Search artists">
+    </div>
+  </div>
+  <p class="results-count" id="artists-count"></p>
+  <div class="grid-4" id="artists-grid"></div>
+  <div class="empty-state" id="artists-empty" style="display:none">
+    <h3>No artists found</h3>
+    <p>Try a different name, town, or medium.</p>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="nav-logo-circle"></span>
+          <span class="nav-logo-text">Friends Forever<span class="nav-logo-sub">Zimbabwe</span></span>
+        </div>
+        <p>A collective of more than thirty sculptors and painters from Zimbabwe, sharing hand-carved stone and contemporary painting with the world.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="artists.html">Artists</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="index.html">The Collective</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Inquiries</h4>
+        <ul>
+          <li><a href="mailto:info@friendsforeverzimbabwe.com">info@friendsforeverzimbabwe.com</a></li>
+          <li class="muted">Harare, Zimbabwe</li>
+          <li class="muted">Exhibiting worldwide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Friends Forever Zimbabwe. All works &copy; the artists.</p>
+      <p>Sculpture &middot; Painting &middot; Since 1989</p>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+<script>
+let ALL_ARTISTS = [];
+let filter = 'All', query = '';
+
+function render(){
+  const results = ALL_ARTISTS.filter(a=>{
+    const mf = filter==='All'||a.type===filter;
+    const q = query.trim().toLowerCase();
+    const mq = !q||a.name.toLowerCase().includes(q)||a.hometown.toLowerCase().includes(q)||a.tagline.toLowerCase().includes(q);
+    return mf&&mq;
+  });
+  document.getElementById('artists-count').textContent = `Showing ${results.length} artist${results.length===1?'':'s'}`;
+  const grid = document.getElementById('artists-grid');
+  const empty = document.getElementById('artists-empty');
+  if(!results.length){ grid.innerHTML=''; empty.style.display='block'; return; }
+  empty.style.display='none';
+  grid.innerHTML = results.map(a=>`
+    <a href="artist.html?slug=${a.slug}" class="artist-card">
+      <div class="artist-card-img">${a.portrait?`<img src="${a.portrait}" alt="Portrait of ${a.name}" loading="lazy">`:'<div style="height:100%;background:var(--secondary)"></div>'}<span class="artist-card-badge">${a.type}</span></div>
+      <div class="artist-card-body"><h3>${a.name}</h3><p class="hometown">${a.hometown}</p><p class="tagline">${a.tagline}</p></div>
+    </a>`).join('');
+}
+
+fetch('data/artists.json').then(r=>r.json()).then(({artists})=>{
+  ALL_ARTISTS = artists;
+  document.getElementById('artists-heading').textContent = `${artists.length} artists, one community`;
+  render();
+  document.querySelectorAll('.pill').forEach(btn=>{
+    btn.addEventListener('click',()=>{ filter=btn.dataset.filter; document.querySelectorAll('.pill').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); render(); });
+  });
+  document.getElementById('artist-search').addEventListener('input',e=>{ query=e.target.value; render(); });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+  command = ""
+
+# No build step — files are served as-is.
+# Netlify Identity + Git Gateway powers the /admin CMS.
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
